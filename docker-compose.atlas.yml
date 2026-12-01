@@ -1,0 +1,26 @@
+# Modo Atlas: roda somente FastAPI + Streamlit; banco de dados fica na nuvem.
+# A URI com credenciais e lida do arquivo .env.atlas (NAO versionar).
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    volumes:
+      - ./dados:/app/dados:ro
+    environment:
+      MONGO_URI: ${MONGO_URI:?Preencha MONGO_URI no arquivo .env.atlas}
+      MONGO_DB: ${MONGO_DB:-campinas_em_movimento}
+    ports:
+      - "127.0.0.1:8000:8000"
+  dashboard:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    restart: unless-stopped
+    environment:
+      API_URL: http://api:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      - api

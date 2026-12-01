@@ -1,0 +1,11 @@
+Campinas em Movimento - pontos para apresentar
+
+1. Tema: sinistros de trânsito em Campinas, ligados aos ODS 3 e 11.
+2. Fontes: Infosiga/Detran-SP (sinistros, veículos e pessoas de 2025) e Senatran (frota de setembro de 2026).
+3. Tratamento em Python: seleção de Campinas, exclusão de notificações, correção de campos e vínculo dos registros pelo ID do sinistro.
+4. Mostrar no MongoDB Atlas as coleções sinistros, veiculos, pessoas e frota, além dos índices.
+5. Abrir http://localhost:8000/docs e executar /api/overview e /api/charts. Explicar que a FastAPI consulta o Atlas.
+6. Abrir http://localhost:8501 e mostrar os oito gráficos e o grafo.
+7. Fechar explicando que os dados de sinistros e frota são de períodos diferentes, então não calculamos uma taxa juntando os dois.
+
+Antes da apresentação: deixar API e Streamlit abertos nos dois terminais. Separar prints do Atlas, do teste de conexão e do painel. O acesso por localhost funciona apenas no computador que está executando o sistema.

@@ -1,0 +1,13 @@
+COPIE OS ARQUIVOS DA PASTA DO GOOGLE DRIVE:
+Campinas_em_Movimento/02_selecionados_Campinas/
+
+Obrigatorios:
+infosiga_sinistros_campinas_2025.csv
+infosiga_veiculos_campinas_2025.csv
+infosiga_pessoas_campinas_2025.csv
+senatran_frota_por_tipo_campinas_2026.csv
+
+Alternativa ao ultimo arquivo:
+senatran_frota_campinas_setembro_2026.csv
+
+NÃO inclua dados pessoais sensíveis adicionais no repositório público.

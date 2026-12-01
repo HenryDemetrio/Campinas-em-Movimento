@@ -1,0 +1,6 @@
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+pymongo>=4.6,<5
+pandas>=2.1,<3
+python-dateutil>=2.8,<3
+dnspython>=2.4,<3  # suporte ao URI mongodb+srv:// do Atlas
