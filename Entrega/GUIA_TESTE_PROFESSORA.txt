@@ -1,0 +1,14 @@
+DEMONSTRACAO AO VIVO - CSV x MONGODB
+
+1. Execute seed em um Atlas novo: python -m scripts.seed
+2. Deixe API e Streamlit rodando; confira 2.590 sinistros.
+3. Mostre no backend/main.py a consulta via MongoClient e aggregate().
+4. Mostre no frontend/app.py requests.get() para /api/charts.
+5. PARE API e Streamlit. Renomeie dados para dados_ocultados.
+6. REINICIE API e Streamlit. Abra o dashboard. Continua mostrando os dados.
+7. Rode python -m scripts.conferir_api. A API consulta o MongoDB.
+8. Restaure a pasta: Rename-Item dados_ocultados dados.
+
+Explique: load_csv() so atua ao preparar os documentos ANTES de inserir no MongoDB.
+O dashboard so pede JSON a FastAPI, que consulta o banco.
+Nao apagar o ETL: ele comprova como os dados foram tratados.

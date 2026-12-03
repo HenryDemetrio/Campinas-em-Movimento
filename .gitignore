@@ -6,21 +6,15 @@ __pycache__/
 .pytest_cache/
 .coverage
 
-# Segredos e configurações pessoais
+# Credenciais e configuracoes locais
 .env
 .env.*
 !.env.example
 !.env.atlas.example
 .streamlit/secrets.toml
 
-# Dados brutos/selecionados ficam no Drive, não no GitHub
-dados/*.csv
-dados/*.zip
-dados/*.xlsx
-dados/*.xls
-dados/*.rar
-
-# Arquivos temporários
+# Arquivos temporarios
 *.log
 .DS_Store
 Thumbs.db
+dados_ocultados/

@@ -1,0 +1,54 @@
+{
+  "origem": {
+    "sinistros": "Infosiga/Detran-SP (Campinas, 2025)",
+    "frota": "Senatran (Campinas, setembro de 2026)"
+  },
+  "descricao": "Registros REAIS previamente tratados com backend/etl.py. Snapshot reprodutivel, sem CSV bruto nem credenciais.",
+  "colecoes": {
+    "sinistros": {
+      "arquivo": "sinistros.jsonl.gz",
+      "documentos": 2590,
+      "sha256": "fc0ee8b87b3886119b2eda39044c1a673ad63274f8dde3c39c55aa2f88cf444c"
+    },
+    "veiculos": {
+      "arquivo": "veiculos.jsonl.gz",
+      "documentos": 4524,
+      "sha256": "6d0d2acac7a2974217aefe95749ed76c24fb4e959be0a0c69da87d6d5175baed"
+    },
+    "pessoas": {
+      "arquivo": "pessoas.jsonl.gz",
+      "documentos": 5407,
+      "sha256": "1b0f3f66f87c9fd54e1805a174ef684e8c1a53ebd7c8b5c679464ef4a5da2794"
+    },
+    "frota": {
+      "arquivo": "frota.jsonl.gz",
+      "documentos": 21,
+      "sha256": "cdb63005ad77d9a7667659a557c7babd4ae84ed0758281a2548ae8b731d2ee44"
+    }
+  },
+  "estatisticas_etl": {
+    "sinistros": {
+      "entrada": 5054,
+      "ignorados_sem_id": 0,
+      "notificacoes_excluidas": 2464,
+      "duplicados": 0,
+      "fora_de_2025": 0,
+      "saida": 2590
+    },
+    "veiculos": {
+      "entrada": 4528,
+      "saida": 4524,
+      "id_veiculo_ausente": 0
+    },
+    "pessoas": {
+      "entrada": 5471,
+      "saida": 5407,
+      "id_pessoa_ausente": 0
+    },
+    "frota": {
+      "entrada": 21,
+      "tipos": 21,
+      "soma_categorias": 1037057
+    }
+  }
+}

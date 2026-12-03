@@ -1,0 +1,22 @@
+﻿_id;tipo_veiculo;quantidade;competencia;municipio;fonte
+2026-09::automovel;Automovel;656527;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::bonde;Bonde;0;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::caminhao;Caminhao;20499;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::caminhao_trator;Caminhao Trator;4540;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::caminhonete;Caminhonete;68735;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::camioneta;Camioneta;57777;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::chassi_plataf;Chassi Plataf;0;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::ciclomotor;Ciclomotor;836;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::micro_onibus;Micro Onibus;3690;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::motocicleta;Motocicleta;149696;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::motoneta;Motoneta;23135;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::onibus;Onibus;5461;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::quadriciclo;Quadriciclo;13;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::reboque;Reboque;13474;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::semi_reboque;Semi Reboque;5990;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::side_car;Side Car;8;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::outros;Outros;4548;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::trator_estei;Trator Estei;2;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::trator_rodas;Trator Rodas;213;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::triciclo;Triciclo;314;2026-09;CAMPINAS;Senatran/Ministério dos Transportes
+2026-09::utilitario;Utilitario;21599;2026-09;CAMPINAS;Senatran/Ministério dos Transportes

@@ -6,6 +6,10 @@ import os
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pymongo import MongoClient
+from dotenv import load_dotenv
+
+# Carrega conexao LOCAL; nenhum segredo deve ficar no codigo ou no GitHub.
+load_dotenv(".env.atlas", override=False)
 
 app = FastAPI(title='Campinas em Movimento | API', version='1.1')
 app.add_middleware(

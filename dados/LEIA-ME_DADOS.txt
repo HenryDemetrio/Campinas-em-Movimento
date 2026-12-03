@@ -1,0 +1,20 @@
+DADOS REAIS DO PROJETO - Campinas em Movimento
+
+1) CSVs nesta pasta dados/: arquivos reais de ENTRADA do ETL, ainda nao limpos completamente.
+   ATENCAO: ja sao recortes de Campinas/2025 extraidos dos arquivos publicos.
+   Nao sao o ZIP historico completo do Estado de Sao Paulo (2015-2026).
+   Quantidades: sinistros 5054; veiculos 4528; pessoas 5471; Senatran 21 categorias.
+
+2) Pasta tratados/: arquivos CSV GERADOS com backend/etl.py a partir dos arquivos de entrada.
+   Quantidades: sinistros 2590; veiculos 4524; pessoas 5407; frota 21.
+   Os 2464 registros excluidos de sinistros foram notificacoes nao incluidas no recorte.
+
+3) Pasta seed/: snapshot JSONL compactado de dados reais TRATADOS, com manifesto SHA-256.
+   python -m scripts.seed --dry-run confere os arquivos sem tocar no banco.
+   python -m scripts.seed prepara um banco MongoDB novo, indicado no .env.atlas local.
+
+4) O DASHBOARD NUNCA LE ESSES CSVs. O frontend chama a FastAPI; a API consulta o MongoDB.
+   Para provar: depois de rodar o seed, renomeie 'dados' para 'dados_ocultados' e reinicie
+   FastAPI + Streamlit. O painel deve continuar mostrando os mesmos valores.
+
+Fontes: Infosiga/Detran-SP (sinistros Campinas 2025), Senatran/Min. Transportes (frota set/2026).
